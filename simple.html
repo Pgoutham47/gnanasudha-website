@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GNANASUDHA Educational Society</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: white;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Top Bar */
+        .top-bar {
+            background-color: #2c2c2c;
+            padding: 8px 0;
+            font-size: 14px;
+            color: white;
+        }
+        
+        .top-bar-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .social-icons {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .social-icons a {
+            color: white;
+            text-decoration: none;
+            padding: 5px;
+        }
+        
+        /* Navigation */
+        .navbar {
+            background-color: #3a3a3a;
+            padding: 15px 0;
+        }
+        
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .logo-icon {
+            font-size: 30px;
+            color: #00a651;
+        }
+        
+        .logo-text h1 {
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+            margin: 0;
+        }
+        
+        .logo-text p {
+            color: white;
+            font-size: 12px;
+            margin: 0;
+        }
+        
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+        
+        .nav-menu a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .nav-menu a:hover {
+            color: #00a651;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                        url('https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=1920&h=800&fit=crop&crop=faces') center/cover;
+            height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            color: white;
+            text-align: center;
+        }
+        
+        .hero-content h2 {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+        
+        .hero-content p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            max-width: 600px;
+        }
+        
+        .btn-primary {
+            background-color: #00a651;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        
+        .btn-primary:hover {
+            background-color: #008a44;
+        }
+        
+        /* About Section */
+        .about {
+            padding: 80px 0;
+            background-color: white;
+        }
+        
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        .about-text h2 {
+            font-size: 36px;
+            font-weight: bold;
+            color: #00a651;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+        }
+        
+        .about-text p {
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+            color: #666;
+        }
+        
+        .btn-secondary {
+            background-color: #666;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        
+        .btn-secondary:hover {
+            background-color: #555;
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        
+        /* Statistics Section */
+        .statistics {
+            padding: 80px 0;
+            background-color: #2c2c2c;
+            color: white;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 36px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: white;
+        }
+        
+        .stat-label {
+            font-size: 16px;
+            color: #ccc;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+        
+        /* Footer */
+        .footer {
+            background-color: #f5f5f5;
+            padding: 60px 0 0;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 2fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-column h4 {
+            color: #333;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-column ul li a {
+            color: #666;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        
+        .footer-column ul li a:hover {
+            color: #00a651;
+        }
+        
+        .footer-bottom {
+            background-color: #2c2c2c;
+            padding: 20px 0;
+            text-align: center;
+            color: white;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+            
+            .hero-content h2 {
+                font-size: 32px;
+            }
+            
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="contact-info">
+                    <span>+01 7671980809 | 040-40269902</span>
+                </div>
+                <div class="email-social">
+                    <span class="email">info@gnanasudhango.com</span>
+                    <div class="social-icons">
+                        <a href="#">LinkedIn</a>
+                        <a href="#">Facebook</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">YouTube</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <div class="logo-icon">🌿</div>
+                    <div class="logo-text">
+                        <h1>GNANASUDHA</h1>
+                        <p>Educational Society</p>
+                    </div>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#aims">Aims & Objectives</a></li>
+                    <li><a href="#projects">Our Projects</a></li>
+                    <li><a href="#support">Support Us</a></li>
+                    <li><a href="#governance">Governance</a></li>
+                    <li><a href="#skills">Skill Development</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>AIM & OBJECTIVE</h2>
+            <p>To run educational institutions freely to the needy, poor, orphans and disabled students.</p>
+            <button class="btn-primary">READ MORE</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>ABOUT</h2>
+                    <p>Gnanasudha NGO is a registered Trust, based in Hyderabad, Telangana, India, working towards the upliftment of the destitute and deprived of the society. Gnanasudha NGO extends its helping hand to needy, poor, disabled, destitute persons to make them good citizens of tomorrow. Gnanasudha NGO has been working towards restoring basic rights of survival to children at the budding stage to give them a better future.</p>
+                    <button class="btn-secondary">READ MORE</button>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=500&h=500&fit=crop&crop=faces" alt="Children with raised hands">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="statistics">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">135780</div>
+                    <div class="stat-label">Donations</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">14780</div>
+                    <div class="stat-label">Causes</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">3780</div>
+                    <div class="stat-label">Volunteers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">537860</div>
+                    <div class="stat-label">Saved</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <div class="logo-icon">🌿</div>
+                        <div class="logo-text">
+                            <h3>GNANASUDHA Educational Society</h3>
+                        </div>
+                    </div>
+                    <p>We should take notes on the charity, including their goal, how successful they are, any important information that you would want</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Useful Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#aims">Aims & Objectives</a></li>
+                        <li><a href="#projects">Our Projects</a></li>
+                        <li><a href="#support">Support Us</a></li>
+                        <li><a href="#governance">Governance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Training Centers</h4>
+                    <ul>
+                        <li>Secunderabad</li>
+                        <li>LB Nagar</li>
+                        <li>Adilabad</li>
+                        <li>Warangal</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact Us</h4>
+                    <div class="contact-item">
+                        <span>📞 (Center Manager) (+91) 75/7980899</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>📞 (Landline) 040-40269592</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>📞 (Hr) (+91) 9494290343</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>✉ info@gnanasudhango.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>📍 #509, Navketan Complex, Opp. Clock Tower, SD Road, Madhuranagar, Karmari Guda, Shivaji Nagar, Secunderabad, Telangana 500003</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2017 All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
